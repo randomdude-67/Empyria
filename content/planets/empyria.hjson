@@ -1,0 +1,10 @@
+type: Planet
+name: Empyria
+description: The homeworld of the Empyria campaign.
+parent: sun
+radius: 1
+sectorSize: 3
+accessible: true
+visible: true
+alwaysUnlocked: true
+startSector: 0

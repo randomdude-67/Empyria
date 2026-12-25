@@ -1,0 +1,17 @@
+type: StaticWall
+name: Editor Test Wall
+description: An indestructible wall available only in the map editor.
+
+# Add a matching sprite at sprites/editor-test-wall.png.
+variants: 1
+mapColor: 6b706b
+
+# Keep it in the editor palette and out of normal build menus.
+inEditor: true
+buildVisibility: editorOnly
+
+# Prevent destruction and editor right-click breaking.
+destructible: false
+breakable: false
+playerUnmineable: true
+requirements: []
