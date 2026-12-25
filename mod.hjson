@@ -3,5 +3,5 @@ displayName: Empyria
 author: Randomdude-67
 description: Blizzard simulator
 version: 0.0.1
-minGameVersion: 160
+minGameVersion: 156
 hidden: false

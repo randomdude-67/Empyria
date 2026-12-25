@@ -1,9 +1,42 @@
 type: Planet
 name: Empyria
-description: The homeworld of the Empyria campaign.
+description: Uhh Blizzard sim start
 parent: sun
 radius: 1
-sectorSize: 3
+sectorSize: 1
+updateLighting: false
+cloudMesh: [
+  {
+    type: HexSkyMesh
+    seed: 31
+    speed: 0.12
+    radius: 0.08
+    divisions: 5
+    color: b8dcf5a0
+    octaves: 2
+    persistence: 0.45
+    scale: 1.15
+    thresh: 0.35
+  }
+  {
+    type: HexSkyMesh
+    seed: 47
+    speed: -0.08
+    radius: 0.15
+    divisions: 4
+    color: eaf6ff80
+    octaves: 2
+    persistence: 0.45
+    scale: 1.35
+    thresh: 0.2
+  }
+]
+hasAtmosphere: true
+atmosphereColor: d7edff
+atmosphereRadIn: 0.015
+atmosphereRadOut: 0.12
+iconColor: a9d8ff
+landCloudColor: c7e8ff
 accessible: true
 visible: true
 alwaysUnlocked: true

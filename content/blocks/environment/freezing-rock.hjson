@@ -1,0 +1,7 @@
+{
+    type: StaticWall
+    name: Freezing Rock
+    description: how dare you go into the mod files to read this
+    variants: 2
+    buildVisibility: editorOnly
+}
