@@ -1,7 +1,8 @@
 name: empyria-afdrfgd
 displayName: Empyria
 author: Randomdude-67
-description: Blizzard simulator
+description: "Blizzard simulator [SUPER INDEV]
+Currently only has some custom blocks, cores and units, the planet doesnt have a campaign yet."
 version: 0.0.1
 minGameVersion: 156
 hidden: false
