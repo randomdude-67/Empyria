@@ -1,7 +1,11 @@
 {
-    type: StaticWall
-    name: Freezing Rock
-    description: how dare you go into the mod files to read this
+    type: Floor
     variants: 2
-    buildVisibility: editorOnly
+    name: Freezing Rock
+    description: Stop cheating
+    inEditor: true
+    attributes: {
+        heat: -0.5
+        oil: 0.1
+    }
 }
