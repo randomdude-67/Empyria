@@ -23,6 +23,7 @@
     mineFloor: false
     mineTier: 2
     mineSpeed: 6.5
+    outlineColor: 000000
 
     weapons: [
     {

@@ -15,4 +15,7 @@
     incinerateNonBuildable: true
     thrusterLength: 3.5
     unitType: corona
+        shownPlanets: [
+         empyria
+    ]
 }
