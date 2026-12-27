@@ -11,6 +11,12 @@
 
     consumes: {
         power: 0.083333336
+        liquid: {
+            liquid: water
+            amount: 0.05
+            booster: true
+            optional: true
+        }
     }
 
     researchCostMultiplier: 0.5
