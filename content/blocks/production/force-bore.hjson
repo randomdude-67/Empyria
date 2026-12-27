@@ -1,0 +1,21 @@
+{
+    type: BeamDrill
+    name: Force Bore
+    description: 'Fires supercooled air at an extremely high pressure to dislodge ores. Requires power.'
+    size: 2
+    tier: 2
+    drillTime: 240
+    range: 3
+    itemCapacity: 10
+    sparkColor: ebf5ff
+
+    consumes: {
+        power: 0.083333336
+    }
+
+    researchCostMultiplier: 0.5
+    category: production
+    requirements: [
+        invar/15
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    type: OreBlock
+    name: Ilmenite (wall)
+    itemDrop: ilmenite
+    wallOre: true
+    variants: 3
+}

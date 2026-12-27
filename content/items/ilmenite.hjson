@@ -1,0 +1,10 @@
+{
+    type: Item
+    name: Ilmenite
+    description: 'Combination of natural materials mashed together. The only precious thing in this mix is tritanium, which must be processed.'
+    hardness: 2
+    color: 17202b
+    shownPlanets: [
+        empyria
+    ]
+}

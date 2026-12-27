@@ -1,7 +1,7 @@
 {
     type: flying   
     name: Corona
-    description: Core unit for Core: Helios, decently fast, with slow build speed
+    description: "Core unit for Core: Helios, decently fast, with slow build speed"
 
     flying: true
     controller: BuilderAI
@@ -23,29 +23,29 @@
     mineFloor: false
     mineTier: 2
     mineSpeed: 6.5
-    outlineColor: 000000
+    outlineColor: 2c2c2c
 
     weapons: [
-    {
-        type: RepairBeamWeapon
-        x: 0
-        y: 6.5
-        shootY: 0
-        rotate: false
-        mirror: false
-        beamWidth: 0.7
-        repairSpeed: 30
-        fractionRepairSpeed: 0.1
-        aimDst: 0
-        shootCone: 15
-        targetUnits: false
-        targetBuildings: true
-        autoTarget: false
-        controllable: true
-        bullet: {
-        maxRange: 65
+        {
+            type: RepairBeamWeapon
+            x: 0
+            y: 6.5
+            shootY: 0
+            rotate: false
+            mirror: false
+            beamWidth: 0.7
+            repairSpeed: 30
+            fractionRepairSpeed: 0.1
+            aimDst: 0
+            shootCone: 15
+            targetUnits: false
+            targetBuildings: true
+            autoTarget: false
+            controllable: true
+            bullet: {
+            maxRange: 65
+            }
         }
-    }
     ]
 
 }

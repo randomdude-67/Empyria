@@ -2,4 +2,9 @@
     type: Item
     name: Invar
     description: Material known for contracting and expanding very little in extreme temperatures. Base material on Empyria
+    hardness: 1
+    color: 455e40
+    shownPlanets: [
+        empyria
+    ]
 }
