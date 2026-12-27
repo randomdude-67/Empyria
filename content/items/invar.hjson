@@ -1,0 +1,5 @@
+{
+    type: Item
+    name: Invar
+    description: Material known for contracting and expanding very little in extreme temperatures. Base material on Empyria
+}

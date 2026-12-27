@@ -1,0 +1,18 @@
+{
+    type: CoreBlock
+    name: "Core: Helios"
+    description: Nest of all small-scale operations on Empyria's surface
+    size: 4
+    hasItems: true
+    capacity: 2000
+    health: 4000
+    armor: 3
+    buildVisibility: shown
+    category: effect
+    isFirstTier: true
+    allowSpawn: true
+    requiresCoreZone: true
+    incinerateNonBuildable: true
+    thrusterLength: 3.5
+    unitType: corona
+}

@@ -1,0 +1,7 @@
+{
+    type: OreBlock
+    name: Invar (wall)
+    itemDrop: invar
+    wallOre: true
+    variants: 3
+}
