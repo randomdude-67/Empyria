@@ -1,0 +1,47 @@
+{
+    type: ConsumeGenerator
+    name: Thermal Battery
+    description: Uses ilmenite to generate power via its natural heat.
+    size: 2
+    hasPower: true
+    hasItems: true
+    powerProduction: 2.6667
+    itemDuration: 120
+    itemCapacity: 10
+
+    consumes: {
+        items: [
+            ilmenite/1
+        ]
+    }
+
+    requirements: [
+    invar/55
+    ilmenite/30
+    ]
+
+    category: power
+        drawer: {
+        type: DrawMulti
+        drawers: [
+            {
+            type: DrawDefault
+            }
+            {
+            type: DrawRegion
+            suffix: -top
+            spinSprite: true
+            rotateSpeed: 2.5
+            }
+            {
+                type: DrawGlowRegion
+                suffix: -top-glow
+                rotateSpeed: 2.5
+                color: 59ecff
+                alpha: 0.9
+                glowScale: 10
+                glowIntensity: 0.5
+            }
+        ]
+    }
+}

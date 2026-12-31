@@ -1,0 +1,15 @@
+{
+    type: DuctBridge
+    name: Pressurized Duct Bridge
+    description: Transports items over terrain and structures. Often too excited to decide whether a connection is needed.
+    health: 90
+    speed: 4
+    range: 4
+    itemCapacity: 4
+    solid: false
+    requirements: [
+    invar/20
+    ]
+    category: distribution
+    research: pressurized-router
+}

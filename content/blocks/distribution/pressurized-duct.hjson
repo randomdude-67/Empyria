@@ -1,0 +1,13 @@
+{
+    type: Duct
+    name: Pressurized Duct
+    description: Pressurized to negate the cold temperatures of Empyria. Transports items slightly faster than normal.
+    health: 90
+    speed: 6
+    armored: false
+    bridgeReplacement: pressurized-bridge
+    requirements: [
+    invar/1
+    ]
+    category: distribution
+}

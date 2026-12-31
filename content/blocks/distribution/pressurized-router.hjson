@@ -1,0 +1,15 @@
+{
+    type: DuctRouter
+    name: Pressurized Router
+    description: Splits input items across three directions. Can be configured as a sorter.
+    health: 90
+    speed: 4
+    itemCapacity: 1
+    solid: false
+    requirements: [
+        invar/15
+    ]
+    category: distribution
+    research: pressurized-duct
+
+}

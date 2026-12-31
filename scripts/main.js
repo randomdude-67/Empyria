@@ -51,3 +51,32 @@ Events.on(ContentInitEvent, () => {
 
     planet.meshLoader = () => new HexMesh(planet, 5);
 });
+
+// Rebind the DuctBridge span after block loading, matching the working
+Events.on(Packages.mindustry.game.EventType.ClientLoadEvent, function() {
+    const bridge = Vars.content.block("empyria-afdrfgd-pressurized-bridge");
+    if (bridge == null) return;
+
+    const spanName = "empyria-afdrfgd-pressurized-bridge-bridge";
+    if (!Core.atlas.has(spanName)) {
+        Log.err("Empyria bridge span sprite was not packed: " + spanName);
+        bridge.bridgeRegion = bridge.region;
+    } else {
+        bridge.bridgeRegion = Core.atlas.find(spanName, bridge.region);
+    }
+
+    // This block has no separate bridge-bottom texture. Reuse the span there,
+    // and use the existing direction sprite for the moving bridge arrows so
+    // the base block isn't repeated across the connection.
+    bridge.bridgeBotRegion = bridge.bridgeRegion;
+
+    const directionName = "empyria-afdrfgd-pressurized-bridge-dir";
+    if (Core.atlas.has(directionName)) {
+        bridge.dirRegion = Core.atlas.find(directionName, bridge.region);
+        bridge.arrowRegion = bridge.dirRegion;
+    } else {
+        Log.err("Empyria bridge direction sprite was not packed: " + directionName);
+        bridge.dirRegion = bridge.region;
+        bridge.arrowRegion = bridge.region;
+    }
+});
